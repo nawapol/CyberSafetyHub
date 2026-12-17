@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cyber-safety-hub.pages.dev/sitemap.xml

@@ -1,29 +1,99 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://cyber-safety-hub.pages.dev/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/topics/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/topics/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/topics/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/topics/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/tools/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/tools/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/tools/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/tools/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/guides/phishing/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/phishing/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/phishing/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/phishing/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/guides/passwords/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/passwords/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/passwords/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/passwords/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/guides/mfa/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/mfa/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/mfa/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/mfa/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/guides/backup/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/backup/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/backup/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/backup/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/guides/updates/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/updates/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/updates/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/updates/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/guides/links/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/links/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/links/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/links/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/guides/incident/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/incident/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/incident/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/incident/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/about/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/about/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/about/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/about/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/privacy/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/privacy/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/privacy/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/terms/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/terms/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/terms/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/terms/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/topics/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/topics/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/topics/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/topics/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/tools/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/tools/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/tools/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/tools/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/guides/phishing/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/phishing/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/phishing/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/phishing/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/guides/passwords/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/passwords/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/passwords/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/passwords/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/guides/mfa/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/mfa/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/mfa/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/mfa/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/guides/backup/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/backup/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/backup/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/backup/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/guides/updates/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/updates/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/updates/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/updates/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/guides/links/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/links/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/links/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/links/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/guides/incident/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/guides/incident/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/guides/incident/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/guides/incident/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/about/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/about/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/about/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/about/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/privacy/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/privacy/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/privacy/"/></url>
-<url><loc>https://cyber-safety-hub.pages.dev/en/terms/</loc><xhtml:link rel="alternate" hreflang="th" href="https://cyber-safety-hub.pages.dev/terms/"/><xhtml:link rel="alternate" hreflang="en" href="https://cyber-safety-hub.pages.dev/en/terms/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cyber-safety-hub.pages.dev/terms/"/></url>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/about/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/about/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/guides/account-recovery-checklist/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/guides/ai-voice-deepfake-scams/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/guides/backup/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/guides/incident/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/guides/links/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/guides/mfa/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/guides/passwords/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/guides/phishing/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/guides/qr-code-phishing-checklist/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/guides/updates/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/terms/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/tools/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/en/topics/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/guides/account-recovery-checklist/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/guides/ai-voice-deepfake-scams/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/guides/backup/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/guides/incident/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/guides/links/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/guides/mfa/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/guides/passwords/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/guides/phishing/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/guides/qr-code-phishing-checklist/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/guides/updates/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/terms/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/th/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/tools/</loc>
+  </url>
+  <url>
+    <loc>https://cyber-safety-hub.pages.dev/topics/</loc>
+  </url>
 </urlset>

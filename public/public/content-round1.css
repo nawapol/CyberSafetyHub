@@ -1,0 +1,32 @@
+/* Phase 4.7.3A: article additions; scoped to avoid changing existing site layouts */
+.r1-head{padding:2rem 0 1.6rem}
+.r1-head h1{line-height:1.25;margin:.75rem 0;font-size:clamp(1.75rem,4vw,2.65rem);max-width:25ch;overflow-wrap:anywhere}
+.r1-head p{max-width:70ch;line-height:1.8}
+.r1-crumb{font-size:.92rem;opacity:.9}
+.r1-wrap{padding-top:2rem;padding-bottom:3rem}
+.r1-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,29%);gap:2rem;align-items:start}
+.r1-article{max-width:78ch;min-width:0;line-height:1.8}
+.r1-article section{margin:0 0 2rem}
+.r1-article h2{font-size:clamp(1.18rem,2.5vw,1.5rem);line-height:1.45;margin:0 0 .6rem}
+.r1-article p{margin:.3rem 0 1rem;overflow-wrap:anywhere;white-space:pre-line}
+.r1-panel,.r1-aside,.r1-card{border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 22%,transparent);border-radius:12px;padding:1.2rem}
+.r1-panel{margin:1.2rem 0 2rem}
+.r1-aside{font-size:.95rem;line-height:1.6}
+.r1-aside h2{font-size:1.1rem;margin:0 0 .8rem}
+.r1-aside ul{padding-inline-start:1.2rem}
+.r1-aside li{margin:.65rem 0}
+.r1-link{display:inline-flex;align-items:center;margin:.5rem 0;padding:.6rem .9rem;font-weight:700;border:1px solid currentColor;border-radius:7px;text-decoration:none}
+.r1-link:hover,.r1-link:focus-visible{text-decoration:underline}
+.r1-tools label{display:block;font-weight:600;margin:.6rem 0}
+.r1-tools input,.r1-tools select{font:inherit;display:block;width:100%;max-width:26rem;padding:.5rem .65rem;border:1px solid currentColor;border-radius:6px;background:transparent;color:inherit}
+.r1-tools select option{color:#101828;background:#fff}
+.r1-tools button{font:inherit;font-weight:700;padding:.55rem .85rem;border:1px solid currentColor;color:inherit;background:transparent;border-radius:7px;cursor:pointer}
+.r1-tools output{display:block;white-space:pre-line;margin-top:1rem;font-weight:600}
+.r1-new{padding:2rem 0}
+.r1-new h2{margin:0 0 .9rem}
+.r1-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.r1-card{display:block;text-decoration:none;min-width:0}
+.r1-card strong{display:block;line-height:1.5}
+.r1-card span{display:block;line-height:1.6;margin-top:.5rem;opacity:.85}
+.r1-card:hover strong,.r1-card:focus-visible strong{text-decoration:underline}
+@media(max-width:760px){.r1-layout,.r1-grid{grid-template-columns:1fr}.r1-wrap{padding-top:1rem}.r1-head{padding:1.4rem 0}.r1-article{max-width:none}}

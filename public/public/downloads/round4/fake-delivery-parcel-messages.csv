@@ -1,0 +1,3 @@
+﻿Scenario,Verification channel,Safe action
+Unexpected failed parcel,Official carrier app,Check existing tracking
+Unverified fee,Official support,Confirm charge independently

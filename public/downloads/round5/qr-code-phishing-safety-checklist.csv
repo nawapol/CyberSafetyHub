@@ -1,0 +1,3 @@
+﻿Scenario,Independent verification,Safe action,Status
+Unexpected parking notice,Known operator channel,Verify charge,Pending
+Unsolicited sign-in code,Official account page,Do not enter credentials,Pending

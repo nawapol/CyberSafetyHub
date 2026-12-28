@@ -1,0 +1,3 @@
+﻿Test file,Expected content,Restore location,Result
+test-notes.txt,Sample phrase,Separate test folder,Pending
+test-report.txt,Fictional report,Separate test folder,Pending

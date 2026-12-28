@@ -1,0 +1,8 @@
+/* Round 10 sample preview, scoped to articles; existing site theme unchanged. */
+.r10-sample{max-width:100%;overflow-x:auto;margin:1rem 0}
+.r10-sample table{width:100%;border-collapse:collapse;font-size:.92rem}
+.r10-sample caption{text-align:start;font-size:.9rem;padding:.4rem 0;opacity:.85}
+.r10-sample th,.r10-sample td{padding:.55rem .65rem;border:1px solid currentColor;text-align:start;vertical-align:top}
+.r10-sample th{font-weight:700}
+.r10-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;padding:1rem;border:1px solid currentColor;border-radius:7px}
+[data-p474-buy][hidden],[data-p474-note][hidden]{display:none!important}
